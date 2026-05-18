@@ -2,7 +2,7 @@
 
 A custom WordPress plugin that seamlessly integrates the Worknoon Real-Time Chat system into any WordPress eCommerce platform or WooCommerce store.
 
-## ✨ Features
+##  Features
 
 - **Floating Chat Widget**: A beautiful, responsive floating chat widget that appears on all pages.
 - **Shortcode Embed**: Embed the chat interface anywhere using the `[worknoon_chat]` shortcode.
@@ -32,7 +32,7 @@ worknoon-chat-wordpress/
     └── chat-widget.php             # HTML template for the floating widget
 ```
 
-## 🚀 Setup & Installation
+##  Setup & Installation
 
 1. **Clone the repository** into your WordPress plugins folder:
    ```bash
