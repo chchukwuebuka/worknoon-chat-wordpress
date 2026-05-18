@@ -1,0 +1,57 @@
+/* ============================================
+   Worknoon Chat Admin Styles
+   ============================================ */
+
+.worknoon-chat-admin-wrap {
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+.worknoon-chat-admin-wrap h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1d2327;
+}
+
+.worknoon-chat-admin-wrap .form-table th {
+    font-weight: 600;
+    width: 250px;
+}
+
+.worknoon-chat-admin-wrap .regular-text {
+    width: 100%;
+    max-width: 400px;
+}
+
+.worknoon-chat-admin-wrap select {
+    width: 100%;
+    max-width: 200px;
+}
+
+.worknoon-chat-admin-wrap input[type="color"] {
+    cursor: pointer;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    height: 32px;
+    width: 64px;
+    padding: 2px;
+}
+
+.worknoon-chat-admin-wrap .description {
+    color: #646970;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.worknoon-chat-admin-wrap .button-primary {
+    background: #3b82f6;
+    border-color: #2563eb;
+    color: #fff;
+}
+
+.worknoon-chat-admin-wrap .button-primary:hover {
+    background: #2563eb;
+    border-color: #1d4ed8;
+    color: #fff;
+}
